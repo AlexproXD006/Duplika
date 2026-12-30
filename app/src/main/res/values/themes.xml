@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Duplika" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <color name="ic_bg">#1B3BD6</color>
+</resources>
